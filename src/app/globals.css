@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Naradha World: ink blue text on white, saffron for the voice wave and key actions, peacock teal for WhatsApp.
+/* DoothaAI: ink blue text on white, saffron for the voice wave and key actions, peacock teal for WhatsApp.
    Layout: wide sections with a 1120px reading grid; cool mist bands separate sections instead of cards. */
 @theme {
   --color-ink: #13202f;

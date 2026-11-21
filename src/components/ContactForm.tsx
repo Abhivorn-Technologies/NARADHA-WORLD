@@ -77,7 +77,7 @@ export default function ContactForm({ plan }: { plan?: string }) {
       <div className="hidden" aria-hidden="true"><label>Website<input name="website" tabIndex={-1} autoComplete="off" /></label></div>
       <label className="flex items-start gap-3 text-[14.5px] text-ink-2">
         <input type="checkbox" name="consent" className="mt-1 h-4 w-4 accent-[#13202f]" {...a11y("consent")} />
-        <span>I agree that Naradha World may contact me by phone, WhatsApp and email about this request, as described in the <Link href="/privacy" className="font-semibold text-saffron-ink underline underline-offset-2">Privacy Policy</Link>.</span>
+        <span>I agree that DoothaAI may contact me by phone, WhatsApp and email about this request, as described in the <Link href="/privacy" className="font-semibold text-saffron-ink underline underline-offset-2">Privacy Policy</Link>.</span>
       </label>
       {err("consent")}
       {status.kind === "error" && <p role="alert" className="rounded-lg bg-[#fdecea] px-3 py-2 text-[14.5px] text-danger">{status.message}</p>}

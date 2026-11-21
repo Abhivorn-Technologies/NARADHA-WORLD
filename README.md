@@ -1,6 +1,6 @@
-# Naradha World website
+# DoothaAI website
 
-Marketing website for Naradha World (WhatsApp, AI agent and Telugu AI calls for every lead).
+Marketing website for DoothaAI (WhatsApp, AI agent and Telugu AI calls for every lead).
 Next.js 16 (App Router) · TypeScript · Tailwind CSS 4 · zod.
 
 ## Develop
@@ -38,8 +38,8 @@ favicon, Apple touch icon and a generated Open Graph image.
 
 ## Brand
 
-- Mark: `public/brand/naradha-world-mark.svg` (dark-on-light) and `naradha-world-mark-white.svg` (for dark backgrounds).
-- Full logo images: `public/brand/naradha-world-logo.png` and `naradha-world-logo-white.png`.
+- Mark: `public/brand/dootha-ai-mark.svg` (dark-on-light) and `dootha-ai-mark-white.svg` (for dark backgrounds).
+- Full logo images: `public/brand/dootha-ai-logo.png` and `dootha-ai-logo-white.png`.
 - Colours: ink `#13202f`, saffron `#d97706`, peacock `#0e6470`. Fonts: Bricolage Grotesque (headings), Manrope (text).
 
 ## Launch checklist

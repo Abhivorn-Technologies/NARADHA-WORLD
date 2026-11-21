@@ -44,7 +44,7 @@ const industries = [
 ];
 
 const faqs = [
-  { q: "Do I need my own WhatsApp number?", a: "Yes. Naradha World works with the official WhatsApp Business Platform, so your business needs a verified Meta Business account and a number registered for it. We help you set this up during onboarding." },
+  { q: "Do I need my own WhatsApp number?", a: "Yes. DoothaAI works with the official WhatsApp Business Platform, so your business needs a verified Meta Business account and a number registered for it. We help you set this up during onboarding." },
   { q: "What does the AI say when it doesn't know an answer?", a: "It only uses facts from the documents you upload. If the answer isn't there, it tells the lead a team member will confirm, and alerts your salesperson." },
   { q: "Can my team reply themselves?", a: "Yes. Any team member can take over a chat from the dashboard. The AI stops replying to that lead until you hand it back." },
   { q: "Which languages does it support?", a: "WhatsApp replies follow the lead's language: Telugu script, Telugu typed in English letters, or English. Phone calls are in Telugu and switch to English or Hindi if the lead does." },
@@ -79,7 +79,7 @@ export default function Home() {
             <p className="eyebrow">WhatsApp · AI agent · Telugu AI calls</p>
             <h1 className="text-[38px] font-bold leading-[1.08] sm:text-5xl md:text-[54px]">{site.tagline}</h1>
             <p className="max-w-xl text-[17.5px] leading-relaxed text-ink-2">
-              Naradha World replies to every new lead on WhatsApp, answers their questions from your own brochure, calls them in Telugu, and books the site visit or demo. Your team steps in only where a person is needed.
+              DoothaAI replies to every new lead on WhatsApp, answers their questions from your own brochure, calls them in Telugu, and books the site visit or demo. Your team steps in only where a person is needed.
             </p>
             <div className="flex flex-wrap gap-3">
               <Link href="/contact" className="btn btn-primary">Book a demo <IconArrow className="h-4 w-4" /></Link>

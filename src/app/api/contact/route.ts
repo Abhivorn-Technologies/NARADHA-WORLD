@@ -41,9 +41,9 @@ export async function POST(request: Request) {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        name: d.name, phone: d.phone, email: d.email, interest: "Naradha World demo",
+        name: d.name, phone: d.phone, email: d.email, interest: "DoothaAI demo",
         business: d.business, city: d.city, industry: d.industry, monthly_leads: d.leads,
-        plan_interest: d.plan, message: d.message, source_page: "naradha-world/contact",
+        plan_interest: d.plan, message: d.message, source_page: "dootha-ai/contact",
       }),
       signal: AbortSignal.timeout(10_000),
     });

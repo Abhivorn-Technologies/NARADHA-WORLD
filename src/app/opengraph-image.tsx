@@ -15,8 +15,8 @@ export default function OgImage() {
             <path d="M15 33c4.5 0 5.5-11 10-11s5.5 20 10 20 5.5-15 10-15 3.5 6 5 6" fill="none" stroke="#d97706" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
             <circle cx="49.5" cy="14.5" r="7" fill="#d97706" stroke="#13202f" strokeWidth="3.5" />
           </svg>
-          <div style={{ display: "flex", fontSize: 40, fontWeight: 700, letterSpacing: "0.06em" }}>
-            NARADHA<span style={{ color: "#f0a14a", marginLeft: 12 }}>WORLD</span>
+          <div style={{ display: "flex", fontSize: 44, fontWeight: 800 }}>
+            Dootha<span style={{ color: "#f0a14a" }}>AI</span>
           </div>
         </div>
         <div style={{ display: "flex", fontSize: 64, fontWeight: 700, lineHeight: 1.1, maxWidth: 980 }}>{site.tagline}</div>

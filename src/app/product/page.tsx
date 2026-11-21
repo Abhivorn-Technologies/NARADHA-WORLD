@@ -86,7 +86,7 @@ const sections = [
 export default function ProductPage() {
   return (
     <>
-      <PageHeader eyebrow="Product" title="From the first enquiry to the site visit" text="Naradha World combines WhatsApp, an AI agent and Telugu AI calls in one system, with your sales team in control." />
+      <PageHeader eyebrow="Product" title="From the first enquiry to the site visit" text="DoothaAI combines WhatsApp, an AI agent and Telugu AI calls in one system, with your sales team in control." />
       <div className="container-x py-6">
         <nav aria-label="On this page" className="flex flex-wrap gap-x-5 gap-y-2 py-4 text-[14.5px]">
           {sections.map((s) => <a key={s.id} href={`#${s.id}`} className="font-medium text-muted hover:text-ink">{s.title.split(" ").slice(0, 3).join(" ")}</a>)}

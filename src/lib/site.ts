@@ -4,15 +4,15 @@
  * Fill them in before launch (see README → Launch checklist).
  */
 export const site = {
-  name: "Naradha World",
+  name: "DoothaAI",
   tagline: "Answer every lead within a minute, in Telugu and English",
   description:
-    "Naradha World replies to new leads on WhatsApp, calls them with a Telugu AI voice agent, books site visits and demos, and shows which ads bring revenue.",
+    "DoothaAI replies to new leads on WhatsApp, calls them with a Telugu AI voice agent, books site visits and demos, and shows which ads bring revenue.",
   url: (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, ""),
   appUrl: (process.env.NEXT_PUBLIC_APP_URL || "").replace(/\/$/, ""),
 
   company: {
-    legalName: "Abhivorn Technologies" as string, // owner of Naradha World; add "Private Limited" etc. if registered that way
+    legalName: "Abhivorn Technologies" as string, // owner of DoothaAI; add "Private Limited" etc. if registered that way
     registeredAddress: null as string | null,
     city: "Hyderabad, Telangana, India" as string | null, // confirm
     gstin: null as string | null,

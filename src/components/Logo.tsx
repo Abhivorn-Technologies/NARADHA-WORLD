@@ -1,6 +1,6 @@
 type Props = { className?: string; withWordmark?: boolean; inverted?: boolean };
 
-/** Naradha World mark: the world (ring), a voice wave through it and a message dot on its edge. */
+/** DoothaAI mark: the world (ring), a voice wave through it and a message dot on its edge. */
 export function LogoMark({ className = "h-8 w-8", inverted = false }: { className?: string; inverted?: boolean }) {
   const ring = inverted ? "#ffffff" : "#13202f";
   return (
@@ -17,8 +17,8 @@ export default function Logo({ className = "", withWordmark = true, inverted = f
     <span className={`inline-flex items-center gap-2.5 ${className}`}>
       <LogoMark inverted={inverted} />
       {withWordmark && (
-        <span className={`font-display text-[17px] font-bold tracking-[0.06em] ${inverted ? "text-white" : "text-ink"}`}>
-          NARADHA<span className="text-saffron"> WORLD</span>
+        <span className={`font-display text-[21px] font-extrabold leading-none tracking-[-0.01em] ${inverted ? "text-white" : "text-ink"}`}>
+          Dootha<span className="text-saffron">AI</span>
         </span>
       )}
     </span>

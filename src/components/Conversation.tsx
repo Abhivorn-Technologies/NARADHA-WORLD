@@ -1,4 +1,4 @@
-/** Illustration of a real Naradha World WhatsApp conversation (labelled as an example on the page). */
+/** Illustration of a real DoothaAI WhatsApp conversation (labelled as an example on the page). */
 export default function Conversation() {
   return (
     <figure className="w-full max-w-[420px] overflow-hidden rounded-2xl border border-line bg-white shadow-[0_20px_50px_-30px_rgba(19,32,47,.45)]">

@@ -6,7 +6,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Book a demo",
-  description: "Book a demo of Naradha World. We'll show WhatsApp replies, a guided flow and a Telugu AI call on an example for your business.",
+  description: "Book a demo of DoothaAI. We'll show WhatsApp replies, a guided flow and a Telugu AI call on an example for your business.",
   alternates: { canonical: "/contact" },
 };
 

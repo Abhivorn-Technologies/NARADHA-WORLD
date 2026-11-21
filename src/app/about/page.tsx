@@ -19,7 +19,7 @@ export default function AboutPage() {
         <div className="container-x grid gap-12 md:grid-cols-[1.5fr_1fr]">
           <div className="max-w-[68ch] space-y-5 text-[16.5px] leading-relaxed text-ink-2">
             <p>
-              In the old stories, Narada carries messages between worlds and never misses a delivery. We named {site.name} after him because that is the job: make sure no enquiry waits, and every customer hears back in a language they are comfortable with.
+              <span lang="te" className="font-telugu">దూత</span> (Dootha) means messenger: the one who carries a message and makes sure it arrives. That is the job of {site.name}: make sure no enquiry waits, and every customer hears back in a language they are comfortable with.
             </p>
             <p>
               Most businesses that run ads lose leads in the first hour. Someone has to notice the enquiry, call back, send details, book the visit and follow up. When the team is busy or it is late at night, that chain breaks. {site.name} does those steps automatically and brings your team in where a person adds value.

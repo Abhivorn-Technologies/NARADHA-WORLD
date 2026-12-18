@@ -44,8 +44,24 @@ export function CompanyContact() {
   return (
     <ul>
       <li>{c.legalName}</li>
-      <li>Registered address: <Detail value={c.registeredAddress} label="Registered address" /></li>
-      <li>Email: <Detail value={c.supportEmail} label="Support email" /></li>
+      <li>
+        Registered address:{" "}
+        {c.registeredAddress && c.mapUrl ? (
+          <a href={c.mapUrl} target="_blank" rel="noopener noreferrer">
+            {c.registeredAddress}
+          </a>
+        ) : (
+          <Detail value={c.registeredAddress} label="Registered address" />
+        )}
+      </li>
+      <li>
+        Email:{" "}
+        {c.supportEmail ? (
+          <a href={`mailto:${c.supportEmail}`}>{c.supportEmail}</a>
+        ) : (
+          <Detail value={c.supportEmail} label="Support email" />
+        )}
+      </li>
       {c.phone && <li>Phone: {c.phone}</li>}
     </ul>
   );

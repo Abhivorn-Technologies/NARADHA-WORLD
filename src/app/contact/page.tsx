@@ -39,7 +39,17 @@ export default async function ContactPage({ searchParams }: { searchParams: Prom
                 <ul className="space-y-1.5 text-ink-2">
                   {(c.salesEmail || c.supportEmail) && <li>Email: <a className="font-semibold text-saffron-ink" href={`mailto:${c.salesEmail || c.supportEmail}`}>{c.salesEmail || c.supportEmail}</a></li>}
                   {c.phone && <li>Phone: <a className="font-semibold text-saffron-ink" href={`tel:${c.phone.replace(/\s/g, "")}`}>{c.phone}</a></li>}
-                  {c.registeredAddress && <li>{c.registeredAddress}</li>}
+                  {c.registeredAddress && (
+                    <li>
+                      {c.mapUrl ? (
+                        <a className="font-semibold text-saffron-ink" href={c.mapUrl} target="_blank" rel="noopener noreferrer">
+                          {c.registeredAddress}
+                        </a>
+                      ) : (
+                        c.registeredAddress
+                      )}
+                    </li>
+                  )}
                 </ul>
               </div>
             )}
